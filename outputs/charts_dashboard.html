@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project 2 Charts</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #f7f7fb;
+      color: #111;
+    }
+    .wrap {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+    h1 {
+      margin: 0 0 18px;
+      font-size: 28px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: white;
+      border: 1px solid #e3e3e8;
+      border-radius: 10px;
+      padding: 14px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>Classification Model Evaluation</h1>
+    <div class="grid">
+      
+            <section class="card">
+              <h2>Class Distribution</h2>
+              <img src="class_distribution.png" alt="class_distribution">
+            </section>
+            
+            <section class="card">
+              <h2>Feature Scatter</h2>
+              <img src="feature_scatter.png" alt="feature_scatter">
+            </section>
+            
+            <section class="card">
+              <h2>Confusion Matrix Logistic Regression</h2>
+              <img src="confusion_matrix_logistic_regression.png" alt="confusion_matrix_logistic_regression">
+            </section>
+            
+    </div>
+  </main>
+</body>
+</html>
